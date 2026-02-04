@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Light and Dark Mode</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                text-align: center;
+                background-color: white;
+                color: black;
+                transition: background-color 0.5s, color 0.5s;
+            }
+            .dark-mode {
+                background-color: black;
+                color: white;
+            }
+            .light-mode {
+                background-color: white;
+                color: black;
+            }
+            .content {
+                margin-top: 50px;
+            }
+            button {
+                padding: 10px 20px;
+                margin: 20px;
+                font-size: 16px;
+                cursor: pointer;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="content">
+        <h1>Every legend starts somewhere...</h1>
+        <p>Choose your villain origin story:</p>
+        </div>
+        <div>
+            <button id="lightBtn" onclick="document.body.style.backgroundColor='white'; document.body.style.color='black';">Disney</button>
+            <button id="darkBtn" onclick="document.body.style.backgroundColor='black'; document.body.style.color='white';">DARK</button>
+        </div>
+        <script>
+                const lightBtn = document.getElementById("lightBtn");
+                const darkBtn = document.getElementById("darkBtn");
+
+                lightBtn.addEventListener("click", () => {
+                    // Redirect to Valentine page
+                    window.location.href = "valentine.html";
+                });
+
+                darkBtn.addEventListener("click", () => {
+                    document.body.classList.add("dark-mode");
+                    document.body.classList.remove("light-mode");
+                });
+
+                    
+    </script>
+
+
+    </body>
+            
